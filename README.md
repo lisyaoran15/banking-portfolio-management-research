@@ -1,0 +1,1 @@
+some research about how to manage credit portfolio in banks. focusing on analytics risk metrics, leading strategies for better credit quality for branches.
